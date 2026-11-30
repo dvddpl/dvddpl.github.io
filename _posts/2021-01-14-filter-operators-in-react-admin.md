@@ -115,7 +115,7 @@ How can we handle the Operator within the React Component?
 
 What I had in mind was something like this:
 
-![NumberFilter with operator](https://dev-to-uploads.s3.amazonaws.com/i/7m7eszih5q87icmhrtqf.png)
+![NumberFilter with operator](/assets/7m7eszih5q87icmhrtqf.png)
 
 which I found in [AG-Grid Simple filters](https://www.ag-grid.com/documentation/javascript/filter-provided-simple/). but React Admin did not seem to provide such a component, nor allow the configuration of the payload in a way that contains the operator information, along these lines:
 

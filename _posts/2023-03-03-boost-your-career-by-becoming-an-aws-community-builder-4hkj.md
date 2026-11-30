@@ -28,11 +28,11 @@ You don't have to be already an acclaimed blogger or a guru in AWS stuff to be a
 This does not mean that to get in, you just have to apply, though. There is a selection and **acceptance rate** usually varies each year and it depends on the number of active/renewed members each year and their overall yearly targets. I have no idea if the acceptance rate is 5%, 20% or 50% but I think that some competition to be accepted really exist!
 **I applied in 2021**, after blogging for a couple of years - **and my application was rejected**. 
 
-![sobbing](https://media.giphy.com/media/80ydj5hAUoPfZJMiXh/giphy.gif)
+![sobbing](/assets/722589268f-giphy.gif)
 
 The year after I wrote fewer posts overall, but they were more focused on articles and tutorials about AWS services. Last summer I tried again, and I was accepted! ( and that's why I feel so _honoured and proud_ about being one right now! ) 
 
-![excited](https://media.giphy.com/media/S9i8jJxTvAKVHVMvvW/giphy.gif)
+![excited](/assets/f8aff12a14-giphy.gif)
 
 At the moment the application form for this program is closed but it will re-open in July 2023 and you can [add your name to the waitlist](https://aws.amazon.com/developer/community/community-builders/) to be notified and give it a chance!.
 
@@ -74,7 +74,7 @@ Furthermore, in the Slack channels there are some quite "established voices of t
 [Lee Gilmore](https://blog.serverlessadvocate.com/)
 [Yan Cui](https://theburningmonk.com/) and many others AWS Heroes as well. 
 
-![fanboy](https://media.giphy.com/media/xT9IgkqdcSyYnCvcyc/giphy.gif)
+![fanboy](/assets/0030e210f6-giphy.gif)
  I am not usually a fanboy but having the possibility of reading their threads and having questions answered directly by people I have been reading and following for years, and contributed a lot to my professional growth is kinda exciting!
 
 Besides the Slack Channel, you have access to a special Organisation here on Dev.to, so that your posts have automatically a bigger visibility thanks to all the followers that subscribed.  

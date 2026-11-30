@@ -167,7 +167,7 @@ If instead you really prefer a more point and click approach, I really suggest y
 
 I find interacting with the terminal via K9S faster but especially if you are starting out with Kubernetes, having the possibility of checking the configuration of your services directly alongside your code, can be much easier. 
 
-![hacker](https://media3.giphy.com/media/YQitE4YNQNahy/giphy-downsized.gif?cid=6104955ez9w8920pzdzso001t8dtyoe4dzwtvgo3v8ghqjmq&ep=v1_gifs_translate&rid=giphy-downsized.gif&ct=g)
+![hacker](/assets/8d3123481b-giphy-downsized.gif)
 
 
 I really wish you find this helpful, happy debugging!

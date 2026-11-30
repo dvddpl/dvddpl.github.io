@@ -84,7 +84,7 @@ The morning of the Conference, needless to say, I was very nervous, but I really
 
 As silly as it sounds, I followed the advice of a couple of friends to close in the bathroom for a couple of minutes to **breathe, do a Power Pose, and practice tongue twisters** to warm up my voice.  It definitely helped.
 
-![just do it](https://media.giphy.com/media/3o85xtLX7zCyeeWGLC/giphy.gif)
+![just do it](/assets/1a4ebb1271-giphy.gif)
 
 The main point is tricking your brain and **reframing those sensations** you have in your throat and stomach from fear into excitement. 
 >_Of course, my heartbeat is fast, yes I am sweating, and my legs and hands shake a bit but **that is not anxiety, it is excitement**!  I wanted to do this for a long time and now I am here!!!_

@@ -4,18 +4,18 @@ title: 'Managing Incompetence: An Innovative Approach for Dealing with People'
 published: true
 description: dealing with incompetent people is frustrating.  a book review
 tags: career managingpeople, leadership motivation
-cover_image: https://media.giphy.com/media/Uk8VmSYTkhkbK/giphy.gif
+background: /assets/03f1452d3e-giphy.gif
 ---
 
 > Day-in, day-out, managers and supervisors face a myriad of personalities in the workplace. Managing these individual characters can sometimes drive even the calmest boss into a frenzy. Here, is a humorous, yet practical and effective title on how to deal with all those seemingly ‘incompetent' people on your staff. 
 
-![Managing incompetence - book cover](https://dev-to-uploads.s3.amazonaws.com/i/8rxed3xulgbms2u34mz4.jpg)
+![Managing incompetence - book cover](/assets/8rxed3xulgbms2u34mz4.jpg)
 
 I got [this book](https://www.amazon.com/Managing-Incompetence-Innovative-Approach-Dealing/dp/1562868691) for Christmas from a friend who wanted to make fun of me since I became a Technical Lead last year:
 
 >  You are an annoying perfectionist and know-it-all,  you will have a hard time managing people... :-)
 
-![I love mankind. I hate people](https://dev-to-uploads.s3.amazonaws.com/i/7h20pjlzx7m05y43lzz8.jpg)
+![I love mankind. I hate people](/assets/7h20pjlzx7m05y43lzz8.jpg)
 
 
 Of course, I smiled at the title and the book got me hooked and I read it in less than 2 days. 

@@ -21,7 +21,7 @@ Take the pure **Leadership path** - which would mean giving up most of the techn
 
 - Principal Engineer,  Staff Engineer, Solutions Architect?
 
-![which way to go?](https://media.giphy.com/media/llmrnMkLqcssM6sYG7/giphy.gif)
+![which way to go?](/assets/f259a23f72-giphy.gif)
 
 Should we venture into (partially) unknown grounds, where **the needed skills are different from what the ones we have** ( and that proved to be working very well for us)? Or should we stick to what has worked, and that we know we love 100%?
 

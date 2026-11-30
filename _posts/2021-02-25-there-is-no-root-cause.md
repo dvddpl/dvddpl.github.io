@@ -3,7 +3,7 @@ title: What do you mean with 'There is no root cause'?
 published: true
 description: What is Chaos Engineering? How do you debug failures in your system? How do you track down the root cause of those failures?
 tags: chaoseengineering architecture debugging testing
-background: https://dev-to-uploads.s3.amazonaws.com/i/piw4tdybb05ttzb0sbfx.png
+background: /assets/piw4tdybb05ttzb0sbfx.png
 ---
 
 ### What is Chaos Engineering? 
@@ -14,7 +14,7 @@ So I was very eager to see his speech about Chaos Engineering at the [Hamburg Se
 
 On the page explaining the talk, I noticed this picture, and my attention was drawn by **his T-shirt**.
 
-![There is no root cause](https://dev-to-uploads.s3.amazonaws.com/i/txroo307fxiw1en5s92f.jpg)
+![There is no root cause](/assets/txroo307fxiw1en5s92f.jpg)
 
 ### There is No Root cause
 
@@ -25,7 +25,7 @@ Whenever there is a bug, a failure, **don't stop at the symptom**, don't even st
 Go deep, Go further in your investigation. Ask questions. Again and Again.
 Like a kid. _Why? Ok, but why? Oh, and why?_ 
 
-![why](https://media.giphy.com/media/xTiIzRkLahCajWKj1C/giphy.gif)
+![why](/assets/fa629a3f16-giphy.gif)
 
 Until you find an answer, the root cause ( but normally, unlike kids, we should stop at about 5 whys)
 
@@ -52,7 +52,7 @@ That does not mean, we should stop looking for holes or bugs, it means, and this
 
 There is no root cause, does not mean passivity, does not mean, well, if there is not ONE CAUSE I cannot find a solution. it means that the solution is not so simple, that the problem must be considered by multiple perspectives or attacked on many fronts.
 
-![not so simple](https://media.giphy.com/media/3o7TKwUaQ1pjiAqidy/giphy.gif)
+![not so simple](/assets/79bd7747a6-giphy.gif)
 
 > For every complex problem, there is an answer that is clear, simple, and **wrong**.
 H. L. Mencken
@@ -66,7 +66,7 @@ Some useful links:
 [No root causes in complexity](https://www.jenal.org/there-are-no-root-causes-in-complexity/)
 
 and an always amazing Louis CK video about kids and whys 
-[![kids questions - LouisCK](http://img.youtube.com/vi/WZ32BZT9pnk/0.jpg)](https://www.youtube.com/watch?v=WZ32BZT9pnk)
+[![kids questions - LouisCK](/assets/a17a7a618b-0.jpg)](https://www.youtube.com/watch?v=WZ32BZT9pnk)
 
 
 ---- 

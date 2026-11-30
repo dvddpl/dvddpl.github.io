@@ -21,7 +21,7 @@ Even though I did not manage to hold a tech speech at a meetup,  right before th
 My wife  _volonteered me_ - for a [scratch workshop](https://dev.to/dvddpl/i-got-bored-with-asking-my-son-for-multiplication-tables-so-we-programmed-together-a-little-game-with-scratch-1ci7) in my kid´s school.  
 I dunno if speaking in English about AWS or Node in front of 50 developers could have been more terrifying than explaining basic concepts of programming and how to build a basic game with Scratch to 25 4th graders, in german, but I am very proud of doing it, and amazed how my son not only helped me but took over very often in a very professional manner!
 
-![Scratch Workshop](https://dev-to-uploads.s3.amazonaws.com/i/1ae43zzfxw6ynjjxefa6.png)
+![Scratch Workshop](/assets/1ae43zzfxw6ynjjxefa6.png)
 
 ### Career 
 

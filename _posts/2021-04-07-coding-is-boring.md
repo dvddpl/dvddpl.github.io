@@ -2,7 +2,6 @@
 title: Coding is Boring! why do you love coding? 
 published: true
 description: I always find it hard to explain why I love my job.
-cover_image: https://dev-to-uploads.s3.amazonaws.com/uploads/articles/hyov3ks7dfmdfnvuz075.png
 tags: career beginners advice softwareengineering
 background: /assets/passion-led-us-here.png
 ---
@@ -16,7 +15,7 @@ But there is a problem:  _My job is rather dull!_
 
 > For a young kid really the opposite of exciting.
 
-![boring](https://media.giphy.com/media/xULW8PxkpgZDQkXmak/giphy.gif)
+![boring](/assets/4271c049f9-giphy.gif)
 
 - I don't build planes
 - I don't save lives
@@ -24,7 +23,7 @@ But there is a problem:  _My job is rather dull!_
 
 **I sit all day in front of a monitor**, hunting bugs and getting mad at my or other's people code to implement things that can barely be seen like microservices or have no special graphical appeal such as react form components or data grids.  And when I am not actively coding, I spend endless hours in meetings, often useless, boring, or frustrating, to discuss requirements, specifications, and technical details.
 
-![career](https://media.giphy.com/media/IKjbJJmKtWO7Uj4lul/giphy.gif)
+![career](/assets/758b2635e6-giphy.gif)
 
 **But I love it.** 
 For me, it is rewarding and challenging.  And since I completely switched career 16 years ago I never had a boring day!
@@ -42,14 +41,14 @@ Here are my reasons why Software Engineering is exciting:
 
 Actually many people could find the last one their worst nightmare, but for me, **avoiding boredom and doing something different**, learning something new all the time makes me feel alive and enjoy my job.
 
-![bored](https://media.giphy.com/media/iFkHQLzYA09Zm/giphy.gif)
+![bored](/assets/d6b0f7e867-giphy.gif)
 
 I don't know yet how to phrase it in a way that could be attractive to a bunch of 10-12 years old boys and girls, but it is a good start. 
 
 These are my reasons, why do you love coding? Why did you start coding and keep on doing that?
 
 
-![satisfaction](https://media.giphy.com/media/26FLh2XOL18X7oKPu/giphy.gif)
+![satisfaction](/assets/88d04bce52-giphy.gif)
 
 
 

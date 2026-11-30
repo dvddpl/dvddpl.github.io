@@ -22,7 +22,7 @@ None of the developers who worked on that codebase was still in the company, doc
 
 How could we **safely** make changes to _that_? I wasn't even sure I could check out the repo and redeploy it - given that many of it dependencies and framework were also by now outdated, if not entirely deprecated?
 
-![sweating](https://media.giphy.com/media/32mC2kXYWCsg0/giphy.gif)
+![sweating](/assets/e2e0433d76-giphy.gif)
 
 Despite our lack of PHP knowledge, reading the code and understanding what it was doing was not so complicated, and after struggling a bit with the **over-engineered OOP abstractions** ( mostly forced by the Dependency Injection Framework being used there) we came to the conclusion that if would have been much better to write the new feature ( and possibly gradually rewrite the entire thing) with a more modern approach in a tech stack we have understanding of.
 

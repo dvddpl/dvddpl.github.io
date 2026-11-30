@@ -4,7 +4,7 @@ published: true
 series: AWS Digest - A curated list of last week(s) interesting article and resources
 description: "List of interesting articles and resources I read in the past week(s)"
 tags: #aws, #techlead, #serverless, #softwaredevelopment
-cover_image: /assets/7mz35amlh2s3rd6op1bf.png
+background: /assets/7mz35amlh2s3rd6op1bf.png
 published_at: 2022-10-31 8:45 +2
 ---
 

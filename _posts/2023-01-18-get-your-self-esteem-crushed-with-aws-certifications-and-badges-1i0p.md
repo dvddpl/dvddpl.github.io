@@ -18,7 +18,7 @@ Try out any [AWS Certification](https://aws.amazon.com/certification/)!
 
 You might have a bad surprise...
 
-![bad surprise](https://media.giphy.com/media/mleukrtMMk1Zm/giphy.gif)
+![bad surprise](/assets/9f11b039fd-giphy.gif)
 
 I have been working in Software Engineering for many years ( and _many_ is not just 5+ as you can see in lots of job ads for  senior developer roles ) and in the last 4 years I have developed and [architected](https://dev.to/aws-builders/look-ma-no-lambda-lambdaless-apigateway-and-dynamodb-integration-with-cdk-2hbd) many [different projects](https://dev.to/aws-builders/from-php-monolith-to-serverless-multi-stack-cross-account-canary-rollout-njo) with Serverless (using API Gateway and Lambdas, Aurora Serverless, DynamoDB, SQS, StepFunctions, S3 Object Lambda and so on).  
 
@@ -33,7 +33,7 @@ And then the harsh reality check!!
 
 ![not passed](/assets/oyji3msb0m6fm3p1k5yd.png)
 
-![what!](https://media.giphy.com/media/RMwRJWb9j6ciiPri3U/giphy.gif)
+![what!](/assets/ba644725da-giphy.gif)
 
 I started telling myself excuses: like in the **driving licence test** it's all about how questions are just purposely phrased in a tricky way, it is just having had the right exposure to specific services or about **memorising stuff** like SAM commands (while at work I use either Serverless or CDK) ( and ultimately I told myself that in the end: **[the more you know, the more you realize you don't know](https://ardalis.com/the-more-you-know-the-more-you-realize-you-dont-know/)**
 
@@ -41,7 +41,7 @@ I started telling myself excuses: like in the **driving licence test** it's all 
 
 But the doubt had already started to creep in.
 
-![sobbing](https://media.giphy.com/media/80ydj5hAUoPfZJMiXh/giphy.gif)
+![sobbing](/assets/722589268f-giphy.gif)
  
 I already mentioned [in this post that sometimes it is good to **listen to that little voice that tells you that you suck**](https://dev.to/dvddpl/maybe-you-should-start-listening-to-that-voice-telling-you-that-you-suck-2i49) and that we need to listen to it not to feel bad or defeated, but to shut out laud: 
 
@@ -55,7 +55,7 @@ And this is what I did.  **I acknowledged that there are some areas which I have
 
 > Good!  more stuff to study, more services to experiment with! more challenges!
 
-![I won't stop, I can't stop](https://media.giphy.com/media/ZbNY1J1wz2Vp4DKlDt/giphy.gif)
+![I won't stop, I can't stop](/assets/e1ed1b3218-giphy.gif)
 
 And the good thing is that AWS provides us with the Skill Builder and with [Ramp Up Guides](https://aws.amazon.com/training/ramp-up-guides/?nc1=h_ls).
 

@@ -8,7 +8,7 @@ background: /assets/telling-you-a-secret.png
 
 Are you usually very **self-confident** and convinced you can do everything and you are very good at what you do or are you mostly full of doubts and feel you are not very good and **you don´t deserve what you have**, and what you achieved is just for some sort of luck?
 
-![Angel vs Devil = Krueger Effect vs Imposter Syndrome](https://dev-to-uploads.s3.amazonaws.com/i/i0kemc5k30xfw9lpco4f.png)
+![Angel vs Devil = Krueger Effect vs Imposter Syndrome](/assets/i0kemc5k30xfw9lpco4f.png)
 
 ### Krueger vs Imposter
 
